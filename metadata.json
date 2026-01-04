@@ -1,0 +1,8 @@
+{
+  "name": "CogniStudy AI",
+  "description": "An intelligent study companion that transforms your course materials into interactive summaries, Q&A sessions, and practice exams using Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
